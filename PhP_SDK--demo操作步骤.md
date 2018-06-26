@@ -10,8 +10,8 @@ PhP_SDK  demo操作步骤：
 
 ![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image2.png)
 
-3.如果没有安装composer，可以到官网下载安装，地址如下： https://getcomposer.org/download/，安装好后输入： composer -V  
- 显示具体版本号代表安装成功。
+3.如果没有安装composer，可以到官网下载安装，地址如下： https://getcomposer.org/download/
+安装好后输入： composer -V  显示具体版本号代表安装成功。
 
 ![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image3.png)
 
@@ -66,12 +66,19 @@ qcloudsms_php采用composer进行安装，要使用qcloudsms功能，只需要�
 2.注释掉命令空间：
 
 //require __DIR__ . "/vendor/autoload.php";
+
 //use Qcloud\Sms\SmsSingleSender;
+
 //use Qcloud\Sms\SmsMultiSender;
+
 //use Qcloud\Sms\SmsVoiceVerifyCodeSender;
+
 //use Qcloud\Sms\SmsVoicePromptSender;
+
 //use Qcloud\Sms\SmsStatusPuller;
+
 //use Qcloud\Sms\SmsMobileStatusPuller;
+
 
 3.添加include，模板群发的核心文件为SmsMultiSender.php。
 
