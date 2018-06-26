@@ -8,10 +8,13 @@ PhP_SDK  demo操作步骤：
 3.如果没有安装composer，可以到官网下载安装，地址如下： https://getcomposer.org/download/，安装好后输入： composer -V  
  显示具体版本号代表安装成功。
 ![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image3.png)
+
 4.在demo这个目录下运行cmd；
 ![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image4.png)
+
 5.在cmd中运行composer install 等待安装完成。
 ![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image5.png)
+
 6.安装完成会自动加载vendor核心内容；
 ![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image6.png)
 7.打开app.php,修改以下参数，填入您的参数，参数从腾讯云短信控制台可以获得；
@@ -37,7 +40,13 @@ qcloudsms_php采用composer进行安装，要使用qcloudsms功能，只需要�
 
 然后运行composer update就可以下载下来了，根据您项目的需求进行更改app.php文件。
 
-手动安装的话
-1.手动下载或clone最新版本qcloudsms_php代码
-2.把qcloudsms_php src（src目录为短信核心内容）目录下的代码放入Autoloading目录
+手动
+
+手动下载或clone最新版本qcloudsms_php代码
+
+把qcloudsms_php放入项目目录
+
+require qcloudsms_php src目录下面的index.php，即可使用，如把qcloudsms放在当前目录下，只需要:
+
+require __DIR__ . "/qcloudsms_php/src/index.php";
 
