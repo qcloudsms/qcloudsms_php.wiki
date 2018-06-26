@@ -1,7 +1,7 @@
 PhP_SDK  demo操作步骤：
 
 1.下载phpsdk：https://github.com/qcloudsms/qcloudsms_php 到本地目录上；
-
+![](https://github.com/qcloudsms/qcloudsms_php/blob/master/docs/images/image1.png)
 2.下载完成后打开demo，找到readme.md，阅读使用步骤；
 
 
