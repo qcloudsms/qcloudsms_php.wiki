@@ -63,7 +63,7 @@ qcloudsms_php采用composer进行安装，要使用qcloudsms功能，只需要�
 
 1.核心内容是src的php文件，如使用// 指定模板ID群发功能。
 
-2.注释掉命令空间：
+2.注释掉app.php的命令空间：
 
 //require __DIR__ . "/vendor/autoload.php";
 
@@ -80,9 +80,9 @@ qcloudsms_php采用composer进行安装，要使用qcloudsms功能，只需要�
 //use Qcloud\Sms\SmsMobileStatusPuller;
 
 
-3.添加include，模板群发的核心文件为SmsMultiSender.php。
+3.添加include，模板群发的核心文件为SmsMultiSender.php（注释掉命名空间）。
 
-4.添加include，底层核心文件为SmsSenderUtil.php。
+4.添加include，底层核心文件为SmsSenderUtil.php（注释掉命名空间）。
 
 5.修改指定参数，然后模拟发送请求或者打开浏览器请求。
 
