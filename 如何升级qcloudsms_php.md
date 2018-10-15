@@ -1,6 +1,6 @@
 * 使用composer
 
-更新composer.json中依赖到最新版本(0.1.3)，再 `php composer.phar update` 即可更新，示例如下：
+更新composer.json中依赖到最新版本(0.1.4)，再 `php composer.phar update` 即可更新，示例如下：
 
 ```json
 {
